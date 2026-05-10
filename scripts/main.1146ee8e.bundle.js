@@ -1,0 +1,2 @@
+"use strict";(self.webpackChunkrooney=self.webpackChunkrooney||[]).push([[792],{589:function(){document.addEventListener("DOMContentLoaded",()=>{})}},function(e){var n;n=589,e(e.s=n)}]);
+//# sourceMappingURL=main.1146ee8e.bundle.js.map
